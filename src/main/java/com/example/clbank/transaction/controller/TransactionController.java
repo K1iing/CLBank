@@ -1,4 +1,4 @@
-package com.example.clbank.transaction;
+package com.example.clbank.transaction.controller;
 
 import com.example.clbank.transaction.dto.TransactionResponse;
 import com.example.clbank.transaction.service.TransactionService;

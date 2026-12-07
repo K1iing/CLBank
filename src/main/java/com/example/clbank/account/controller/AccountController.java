@@ -43,17 +43,17 @@ public class AccountController {
         return accountService.sakeBalance(sakeRequest);
     }
 
-    @PutMapping("/desative")
+    @PutMapping("/desative/{id}")
     public AccountResponse desativeAccount(@PathVariable String id) {
         return accountService.desativeAccount(id);
     }
 
-    @PutMapping("/block")
+    @PutMapping("/block/{id}")
     public AccountResponse blockAccount(@PathVariable String id) {
         return accountService.blockedAccount(id);
     }
 
-    @PutMapping("/active")
+    @PutMapping("/active/{id}")
     public AccountResponse activeAccount(@PathVariable String id) {
         return accountService.activeAccount(id);
     }
